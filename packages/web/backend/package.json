@@ -11,6 +11,6 @@
   },
   "dependencies": {
     "@asynkron/openagent-core": "file:../../core",
-    "ws": "^8.15.1"
+    "ws": "^8.20.1"
   }
 }
